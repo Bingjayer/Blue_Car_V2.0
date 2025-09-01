@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "l298n.h": "c",
+    "main.h": "c",
+    "bluetooth.h": "c",
+    "pid.h": "c",
+    "usart.h": "c",
+    "protocol.h": "c"
+  }
+}
